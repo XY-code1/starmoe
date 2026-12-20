@@ -1,0 +1,29 @@
+{
+  "name": "xingciyuan-ai-ecommerce-cockpit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "星次元 · AI 电商智能体驾驶舱 — 内容、视频、运营、商品、素材、数据、客服一体化企业级 Web 应用",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "dev:server": "node server/index.mjs",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "setup": "node scripts/setup.mjs",
+    "test:api": "node scripts/smoke-test.mjs",
+    "test:e2e": "node scripts/e2e-test.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pdfkit": "^0.15.2",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0"
+  }
+}
