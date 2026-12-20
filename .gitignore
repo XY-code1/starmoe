@@ -1,0 +1,36 @@
+# ---- 依赖 ----
+node_modules/
+web/node_modules/
+
+# ---- 构建产物（启动脚本会自动构建） ----
+web/dist/
+
+# ---- 运行时数据（SQLite 数据库 / 上传素材 / 渲染成片 / 配对令牌，首次启动自动生成） ----
+data/
+data-test/
+data-e2e/
+
+# ---- 本机快捷方式（含本机绝对路径，由 scripts/make-shortcut.mjs 生成） ----
+启动星次元驾驶舱.lnk
+
+# ---- 与本仓库无关的本地演示产物 ----
+downloads/
+wine-recreation/
+dinosaur-beatdown*
+assets/
+AI干活指南*
+财务*
+slide-outline.md
+
+# ---- 本地环境变量（含潜在密钥，模板 .env.example 仍需提交） ----
+.env
+.env.local
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# ---- WorkBuddy 内部状态 ----
+.workbuddy/
