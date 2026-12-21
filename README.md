@@ -197,9 +197,3 @@ A：见 [CONTRIBUTING.md](./CONTRIBUTING.md)，可通过 Gitee Issue 反馈问�
 
 本项目基于 [MIT License](./LICENSE) 开源，可自由使用、修改与分发，但需保留版权声明。
 
----
-
-## 十、相关链接
-
-- 作者主页：<https://gitee.com/huazesec>
-- 仓库地址：见本仓库「克隆/下载」按钮
