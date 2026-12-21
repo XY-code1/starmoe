@@ -10,7 +10,37 @@
 
 ## 运行界面
 
-![星次元 STARMOE 智能体中心运行截图](docs/screenshots/agent-center.png)
+以下为 STARMOE 实际运行截图。点击图片可查看大图。
+
+| 驾驶舱 | 智能体中心 |
+| :---: | :---: |
+| [![驾驶舱](docs/screenshots/dashboard.png)](docs/screenshots/dashboard.png) | [![智能体中心](docs/screenshots/agent-center.png)](docs/screenshots/agent-center.png) |
+| 查看销售、订单、运营指标和近期任务。 | 向「小星」提出运营目标，查看可调用工具和执行记录。 |
+
+| 运营策划 | 内容中心 |
+| :---: | :---: |
+| [![运营策划](docs/screenshots/campaigns.png)](docs/screenshots/campaigns.png) | [![内容中心](docs/screenshots/content.png)](docs/screenshots/content.png) |
+| 策划营销活动、拆解任务并跟踪进度。 | 生成、管理文案与短视频脚本，并安排发布。 |
+
+| 视频工坊 | 商品中心 |
+| :---: | :---: |
+| [![视频工坊](docs/screenshots/video.png)](docs/screenshots/video.png) | [![商品中心](docs/screenshots/products.png)](docs/screenshots/products.png) |
+| 制作短视频分镜、预览并管理渲染任务。 | 维护商品信息、库存和上下架状态。 |
+
+| 素材中心 | 数据分析 |
+| :---: | :---: |
+| [![素材中心](docs/screenshots/assets.png)](docs/screenshots/assets.png) | [![数据分析](docs/screenshots/analytics.png)](docs/screenshots/analytics.png) |
+| 集中管理图片、视频和其他运营素材。 | 查看销售趋势、渠道表现与经营指标。 |
+
+| 智能客服 | 任务中心 |
+| :---: | :---: |
+| [![智能客服](docs/screenshots/service.png)](docs/screenshots/service.png) | [![任务中心](docs/screenshots/tasks.png)](docs/screenshots/tasks.png) |
+| 处理客户消息、查看会话并辅助回复。 | 分配运营任务，按状态跟踪待办与进度。 |
+
+| 团队与设置 | 手机遥控 |
+| :---: | :---: |
+| [![团队与设置](docs/screenshots/settings.png)](docs/screenshots/settings.png) | [![手机遥控](docs/screenshots/mobile.png)](docs/screenshots/mobile.png) |
+| 管理团队成员、店铺资料及系统配置。 | 手机扫码配对后，可查看商品、处理任务并调用小星。 |
 
 ## 一、项目简介
 
